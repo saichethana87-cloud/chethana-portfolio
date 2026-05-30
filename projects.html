@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Projects | Sai Chetana Varma Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    min-height:100vh;
+    background:linear-gradient(
+        135deg,
+        #FDE2E4,
+        #E0F7FA,
+        #E8F5E9,
+        #FFF3E0
+    );
+    color:#2D3748;
+    display:flex;
+    flex-direction:column;
+}
+
+header{
+    text-align:center;
+    padding:50px 20px 20px;
+}
+
+header h1{
+    font-size:2.5rem;
+}
+
+main{
+    flex:1;
+    padding:30px;
+}
+
+.projects-container{
+    max-width:1000px;
+    margin:auto;
+}
+
+.intro{
+    text-align:center;
+    margin-bottom:35px;
+    line-height:1.8;
+}
+
+.project-card{
+    background:rgba(255,255,255,0.75);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    padding:25px;
+    margin-bottom:25px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-5px);
+}
+
+.project-card h2{
+    margin-bottom:10px;
+}
+
+.project-card p{
+    line-height:1.7;
+}
+
+.project-tag{
+    display:inline-block;
+    margin-top:15px;
+    padding:8px 15px;
+    border-radius:20px;
+    background:#CDB4DB;
+    font-size:0.9rem;
+}
+
+.back-btn{
+    display:block;
+    width:max-content;
+    margin:40px auto 0;
+    text-decoration:none;
+    background:#B8C0FF;
+    color:#1F2937;
+    padding:12px 25px;
+    border-radius:12px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.back-btn:hover{
+    background:#CDB4DB;
+    transform:translateY(-3px);
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    color:#4B5563;
+}
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:2rem;
+    }
+
+    main{
+        padding:20px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>My Projects</h1>
+</header>
+
+<main>
+
+<div class="projects-container">
+
+    <div class="intro">
+        <p>
+            These projects represent my learning journey in web development
+            and programming. Each project has helped me strengthen my
+            technical skills, improve problem-solving abilities, and gain
+            practical experience in creating user-friendly applications.
+        </p>
+    </div>
+
+    <div class="project-card">
+        <h2>🌐 Personal Portfolio Website</h2>
+        <p>
+            A responsive and accessible portfolio website developed using
+            HTML5 and CSS3. This project showcases my profile, technical
+            skills, projects, and contact information while following
+            modern web development practices.
+        </p>
+        <span class="project-tag">HTML • CSS</span>
+    </div>
+
+    <div class="project-card">
+        <h2>🎓 Student Management System</h2>
+        <p>
+            A beginner-friendly project designed to manage student records,
+            including storing, updating, and retrieving information. This
+            project helped me understand programming logic and data handling.
+        </p>
+        <span class="project-tag">Python</span>
+    </div>
+
+    <div class="project-card">
+        <h2>💡 Web Development Practice Projects</h2>
+        <p>
+            A collection of mini-projects and landing pages created while
+            learning front-end development. These projects focus on layout
+            design, responsiveness, user experience, and clean coding
+            practices.
+        </p>
+        <span class="project-tag">HTML • CSS • JavaScript</span>
+    </div>
+
+    <a href="index.html" class="back-btn">
+        ← Back to Home
+    </a>
+
+</div>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Sai Chetana Varma. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

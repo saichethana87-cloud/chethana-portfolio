@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Me | Sai Chetana Varma Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    min-height:100vh;
+    background:linear-gradient(
+        135deg,
+        #FFE5EC,
+        #E3F2FD,
+        #E8F5E9,
+        #FFF8E1
+    );
+    color:#2D3748;
+    display:flex;
+    flex-direction:column;
+}
+
+header{
+    text-align:center;
+    padding:50px 20px 20px;
+}
+
+header h1{
+    font-size:2.5rem;
+    color:#2D3748;
+}
+
+main{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.about-card{
+    max-width:900px;
+    width:100%;
+    background:rgba(255,255,255,0.75);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.about-card h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#374151;
+}
+
+.about-card p{
+    line-height:1.9;
+    font-size:1.05rem;
+    text-align:justify;
+    margin-bottom:25px;
+}
+
+.skills-title{
+    margin-bottom:15px;
+    color:#374151;
+}
+
+.skills-list{
+    list-style:none;
+    margin-bottom:30px;
+}
+
+.skills-list li{
+    padding:10px 0;
+    font-size:1.05rem;
+    border-bottom:1px solid rgba(0,0,0,0.08);
+}
+
+.back-btn{
+    display:inline-block;
+    padding:12px 24px;
+    background:#B8C0FF;
+    color:#1F2937;
+    text-decoration:none;
+    border-radius:12px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.back-btn:hover{
+    background:#CDB4DB;
+    transform:translateY(-3px);
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    color:#4B5563;
+}
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:2rem;
+    }
+
+    .about-card{
+        padding:25px;
+    }
+
+    .about-card p{
+        font-size:1rem;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>About Me</h1>
+</header>
+
+<main>
+
+<section class="about-card">
+
+    <h2>Hello, I'm Sai Chetana Varma 👋</h2>
+
+    <p>
+        Hello! I'm <strong>Sai Chetana Varma</strong>, a passionate and enthusiastic B.Tech student pursuing Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning at Anurag Engineering College. I enjoy exploring technology, building creative web experiences, and continuously improving my technical knowledge. My interest in Web Development motivates me to learn modern tools and technologies while creating responsive, user-friendly, and visually appealing websites. I believe in continuous learning, practical experience, and developing solutions that make a positive impact while growing as a future software developer.
+    </p>
+
+    <h3 class="skills-title">💻 My Skills</h3>
+
+    <ul class="skills-list">
+        <li>🌐 HTML5</li>
+        <li>🎨 CSS3</li>
+        <li>⚡ JavaScript</li>
+        <li>📱 Responsive Web Design</li>
+        <li>♿ Web Accessibility Basics</li>
+        <li>🖥️ Front-End Development</li>
+        <li>🚀 Problem Solving</li>
+        <li>📚 Continuous Learning</li>
+    </ul>
+
+    <a href="index.html" class="back-btn">
+        ← Back to Home
+    </a>
+
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Sai Chetana Varma. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

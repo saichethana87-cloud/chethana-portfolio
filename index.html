@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sai Chetana Varma Portfolio</title>
+
+<meta name="description"
+content="Sai Chetana Varma Portfolio - B.Tech Student and Aspiring Web Developer">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    min-height:100vh;
+
+    background:linear-gradient(
+        135deg,
+        #F8E8EE,
+        #E3F2FD,
+        #E8F5E9,
+        #FFF3E0
+    );
+
+    display:flex;
+    flex-direction:column;
+}
+
+header{
+    text-align:center;
+    padding:60px 20px 20px;
+}
+
+header h1{
+    color:#2D3748;
+    font-size:2.5rem;
+}
+
+main{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.hero-card{
+    background:rgba(255,255,255,0.7);
+    backdrop-filter:blur(8px);
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    max-width:700px;
+    width:100%;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+.hero-card h2{
+    margin-bottom:15px;
+    color:#374151;
+}
+
+.hero-card p{
+    color:#4B5563;
+    margin-bottom:25px;
+    line-height:1.6;
+}
+
+.button-container{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    text-decoration:none;
+    padding:12px 24px;
+    background:#A5B4FC;
+    color:#1F2937;
+    border-radius:10px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover,
+.btn:focus{
+    transform:translateY(-2px);
+    background:#C4B5FD;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    color:#4B5563;
+}
+
+@media(max-width:600px){
+
+    header h1{
+        font-size:2rem;
+    }
+
+    .hero-card{
+        padding:25px;
+    }
+
+    .button-container{
+        flex-direction:column;
+    }
+
+    .btn{
+        width:100%;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Sai Chetana Varma Portfolio</h1>
+</header>
+
+<main>
+
+<section class="hero-card" aria-labelledby="welcome-heading">
+
+    <h2 id="welcome-heading">Welcome</h2>
+
+    <p>
+        Hello! I'm Sai Chetana Varma, a B.Tech student passionate
+        about Web Development, Programming, and Technology.
+        Explore my portfolio to learn more about me, my projects,
+        and how to contact me.
+    </p>
+
+    <div class="button-container">
+        <a href="about.html" class="btn">About Me</a>
+        <a href="projects.html" class="btn">Projects</a>
+        <a href="contact.html" class="btn">Contact</a>
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Sai Chetana Varma. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
